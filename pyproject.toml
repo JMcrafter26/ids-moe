@@ -21,7 +21,7 @@ dependencies = [
 [dependency-groups]
 dev = [
     "lefthook>=1.12.2",
-    "python-dotenv>=1.1.1",
+    "python-dotenv>=1.2.2",
     "ruff>=0.12.3",
     "ty>=0.0.1a14",
 ]
